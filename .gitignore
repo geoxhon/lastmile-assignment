@@ -1,0 +1,88 @@
+# ----------------------------------------
+# Dependencies
+# ----------------------------------------
+node_modules/
+**/node_modules/
+.pnp
+.pnp.js
+
+# Bun
+.bun/
+bun.lockb
+
+# ----------------------------------------
+# Environment variables
+# ----------------------------------------
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Keep example env files tracked
+!.env.example
+!**/.env.example
+
+# ----------------------------------------
+# NestJS backend (lastmile-backend)
+# ----------------------------------------
+dist/
+**/dist/
+build/
+**/build/
+*.tsbuildinfo
+
+# ----------------------------------------
+# Next.js frontend (lastmile-frontend)
+# ----------------------------------------
+.next/
+**/.next/
+out/
+**/out/
+next-env.d.ts
+
+# ----------------------------------------
+# Testing
+# ----------------------------------------
+coverage/
+**/coverage/
+*.lcov
+.nyc_output/
+
+# ----------------------------------------
+# Logs
+# ----------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----------------------------------------
+# Editor / OS
+# ----------------------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ----------------------------------------
+# Docker
+# ----------------------------------------
+# Local override files (keep the base docker-compose.yml tracked)
+docker-compose.override.yml
+
+# ----------------------------------------
+# Misc
+# ----------------------------------------
+*.pem
+.cache/
+.temp/
+.tmp/
